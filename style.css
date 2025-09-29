@@ -1,0 +1,200 @@
+@import url('https://fonts.google.com/specimen/Barlow+Semi+Condensed');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --BORDER-RADIUS: 10px;
+    --LINE-HEIGHT: 1.4rem;
+}
+
+body {
+    font-family: 'Barlow Semi Condensed', sans-serif;
+    font-size: 14px;
+    background-color: #ebe8e8;
+    min-width: 100%;
+    box-shadow: black;
+
+}
+
+main {
+    margin: 0 auto;
+    width: 65%;
+    justify-content: center;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    grid:
+        "first first first second fifth "
+        "third fourth fourth fourth fifth"
+    ;
+    gap: 1rem;
+    transform: translateY(120px);
+    box-shadow: 10px 10px 55px -20px #000
+}
+
+h3 {
+    margin-top: 12px;
+    margin-bottom: 12px;
+}
+
+.p {
+    color: gray;
+    font-size: 15px;
+}
+
+.box-2p {
+    color: gray;
+}
+
+.box1 {
+    padding: 20px;
+    background: url(/image/bg-pattern-quotation.svg);
+    background-size: 100px;
+    background-repeat: no-repeat;
+    background-position: 450px 1px;
+    background-color: hsla(305, 69%, 27%, 0.877);
+    grid-area: first;
+    border-radius: var(--BORDER-RADIUS);
+    line-height: var(--LINE-HEIGHT);
+}
+
+.header {
+    display: flex;
+    gap: 0.5rem;
+    align-content: center;
+}
+
+.box1-img {
+    width: 45px;
+    height: 45px;
+    background-image: url(/image/image-daniel.jpg);
+    background-size: cover;
+    border: 1px solid hsl(261, 77%, 83%);
+    border-radius: 50%;
+}
+
+.box1P {
+    color: #fff;
+    font-size: 16px;
+}
+
+.box1-h3 {
+    color: white;
+}
+
+.box2 {
+    padding: 20px;
+    grid-area: second;
+    background-color: hsl(217, 19%, 35%);
+    border-radius: var(--BORDER-RADIUS);
+    line-height: var(--LINE-HEIGHT);
+}
+
+.box2-img {
+    width: 45px;
+    height: 45px;
+    background-image: url(/image/image-jonathan.jpg);
+    background-size: cover;
+    border: 1px solid hsl(261, 77%, 83%);
+    border-radius: 50%;
+}
+
+.box2P {
+    color: white;
+    font-size: 16px;
+}
+
+.box2-h3 {
+    color: white;
+}
+
+
+
+
+.box3 {
+    padding: 20px;
+    background-color: hsl(0, 0%, 100%);
+    grid-area: third;
+    border-radius: var(--BORDER-RADIUS);
+    line-height: var(--LINE-HEIGHT);
+}
+
+.box3-img {
+    width: 45px;
+    height: 45px;
+    background-image: url(/image/image-jeanette.jpg);
+    background-size: cover;
+    border: 1px solid hsl(261, 77%, 83%);
+    border-radius: 50%;
+}
+
+.box3P {
+    color: black;
+    font-size: 16px;
+}
+
+.box3-h3 {
+    color: black;
+}
+
+
+
+.box4 {
+    padding: 20px;
+    color: white;
+    background-color: hsl(0, 0%, 7%);
+    grid-area: fourth;
+    border-radius: var(--BORDER-RADIUS);
+    line-height: var(--LINE-HEIGHT);
+}
+
+.box4-img {
+    width: 45px;
+    height: 45px;
+    background-image: url(/image/image-patrick.jpg);
+    background-size: cover;
+    border: 1px solid hsl(261, 77%, 83%);
+    border-radius: 50%;
+}
+
+.box4P {
+    color: white;
+    font-size: 16px;
+}
+
+.box4-h3 {
+    color: white;
+}
+
+
+
+.box5 {
+    /* width: 100%; */
+    padding: 20px;
+    background-color: hsl(0, 0%, 100%);
+    grid-area: fifth;
+    border-radius: var(--BORDER-RADIUS);
+/*     box-shadow: 10px 10px 15px -5px #000 */;
+    line-height: var(--LINE-HEIGHT);
+}
+
+.box5-img {
+    width: 45px;
+    height: 45px;
+    background-image: url(/image/image-kira.jpg);
+    background-size: cover;
+    border: 1px solid hsl(261, 77%, 83%);
+    border-radius: 50%;
+}
+
+.box5P {
+    color: black;
+    font-size: 16px;
+}
+
+.box5-h3 {
+    color: black;
+}
